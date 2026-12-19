@@ -43,6 +43,10 @@ export default function AgentSidebar() {
     window.location.href = "/signin";
   }
 
+  // const active =
+  // (item.href === "/agent/reports" && pathname.startsWith("/agent/reports")) ||
+  // (item.href.startsWith("/agent/dashboard") && pathname === "/agent/dashboard");
+
   return (
     <aside className="flex w-full shrink-0 flex-col border-b border-slate-200 bg-white lg:sticky lg:top-0 lg:h-screen lg:w-64 lg:border-b-0 lg:border-r">
       <div className="flex h-20 items-center gap-3 border-b border-slate-200 px-6">
